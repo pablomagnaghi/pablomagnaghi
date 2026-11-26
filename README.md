@@ -1,6 +1,7 @@
 # Pablo Magnaghi
 
-Senior backend and platform engineer: distributed systems and AI infrastructure in production.
+Technical lead and senior software engineer: distributed systems and AI in production. Ex-Amazon (Ring), founding engineer.
+
 Buenos Aires, Argentina · working with US companies since 2017, in US time zones.
 
 - **Amazon Ring:** scaled an event pipeline 6x, to 1.2M events per minute, and built a self-service caching layer designed for 300K+ TPS.
